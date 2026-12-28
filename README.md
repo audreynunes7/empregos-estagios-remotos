@@ -117,6 +117,7 @@ O objetivo é centralizar para auxiliar na busca todos os níveis.
 | **[BNE (Banco Nacional de Empregos](https://www.bne.com.br)** |
 | **[Trabalha Brasil](https://www.trabalhabrasil.com.br)** |
 | **[Sólides](https://vagas.solides.com.br)** |
+| **[Otto Sensei](https://www.ottosensei.com/pt-br)** |
 
 
 
